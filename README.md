@@ -1,33 +1,53 @@
-### Honey Badger Universe
+# Honey Badger Universe
 
-Retired client/server applications developer—now building systems software, classic language environments, and local-first tools for the sheer enjoyment of it.
+**An independent workshop for software preservation, personal sovereignty, and retro computing.**
 
-Everything here is free and open-source software (GPLv3 / AGPLv3), built to run locally on your own hardware without telemetry, subscriptions, or cloud dependencies.
+I'm a retired applications developer who spent much of my career working with
+business and government systems. These days I build operating systems, classic
+language environments, and practical local-first applications for the sheer
+enjoyment of it.
 
----
+The projects share a simple philosophy: software should be understandable,
+useful, and under the control of the people who run it.
 
-#### Local-First Personal Sovereignty Tools
-*Software for keeping your own records, finances, and information under your own roof.*
+## Personal sovereignty & digital preservation
 
-| Project | What It Does | Stack |
-| :--- | :--- | :--- |
-| **[HB_Continuum](https://github.com)** | Local-first personal archive and historical research workstation (email, documents, social exports, SQLCipher encryption, optional local Ollama AI). | Python, Rust/Tauri, Vue, SQLite |
-| **[HB_Briefing](https://github.com)** | Local-first RSS/Atom signal monitor that grades what matters, verifies flagged items, and builds cited dossiers. | Python, WebAssembly |
-| **[honey-ledger](https://github.com)** | Self-contained personal finance desktop application with native Microsoft Money file import. | Go, Electron |
+*Keep your records, finances, and knowledge under your own roof.*
 
----
+| Project | Purpose |
+| :--- | :--- |
+| [**HB Continuum**](https://github.com/James-HoneyBadger/HB_Continuum) | A personal archive and historical research workstation for email, documents, and social exports. Search, organize, and verify records without AI; optionally explore them with local Ollama. Python, Rust/Tauri, Vue, SQLite. |
+| [**HB Briefing**](https://github.com/James-HoneyBadger/HB_Briefing) | An RSS/Atom research toolkit for separating signals from noise, building cited dossiers, and following developments. Deterministic analysis with optional AI enrichment. |
+| [**Honey Ledger**](https://github.com/James-HoneyBadger/honey-ledger) | A local-first personal finance desktop application with native Microsoft Money file import. Go and Electron. |
+| [**HB SunRise**](https://github.com/James-HoneyBadger/HB_SunRise) | A standalone tool for recovering historical Microsoft Money data into usable formats, with desktop and command-line interfaces. |
 
-#### Systems, OS Development & Retro Computing
-*From bare-metal x86 assembly to 1960s–1970s language runtimes.*
+## Systems, programming languages & retro computing
 
-| Project | What It Does | Stack |
-| :--- | :--- | :--- |
-| **[Time_Warp_Universe](https://github.com)** | Desktop IDE and unified debugger for ten 1964–1980 languages (BASIC, APL, Logo, PILOT, FOCAL, Forth, Scheme, COMAL, REXX, Smalltalk) plus three retro virtual machines. | C++20, Qt 6, WebAssembly |
-| **[Mellivora_OS](https://github.com)** | From-scratch hobby operating system booting on x86 hardware and QEMU, featuring the custom `HBFS v3` filesystem (`xattr`, permissions) and Ring 3 user mode. | x86 Assembly, C |
-| **[Mellivora_OS_PicoCalc](https://github.com_PicoCalc)** | Handheld port for the ClockworkPi PicoCalc with a full shell, utilities, and built-in BASIC and Tiny C interpreters. | C, Embedded |
+*Explore the machinery beneath modern software, from bare metal to classic language runtimes.*
 
----
+| Project | Purpose |
+| :--- | :--- |
+| [**Time Warp Universe**](https://github.com/James-HoneyBadger/Time_Warp_Universe) | A unified desktop programming and debugging environment for ten classic languages — BASIC, APL, Logo, PILOT, FOCAL, Forth, Scheme, COMAL, REXX, and Smalltalk — alongside retro virtual machines. C++20, Qt 6, WebAssembly. |
+| [**Mellivora OS**](https://github.com/James-HoneyBadger/Mellivora_OS) | A from-scratch 32-bit x86 hobby operating system, with its own filesystem, user-mode execution, shell, and extensive userland. NASM and C. |
+| [**Mellivora PicoCalc**](https://github.com/James-HoneyBadger/Mellivora_OS_PicoCalc) | A keyboard-driven handheld firmware environment with a shell, microSD storage, productivity tools, and BASIC, Tiny C, and Forth. |
 
-#### Ground Rules
-* **Offline-First & Open Formats:** Your data stays on your disk in standard formats you can inspect decades from now.
-* **No Commercial Ambitions:** Solo hobby projects maintained at a steady, sustainable pace. Issues and thoughtful PRs are always welcome; service-level guarantees are not.
+## Open education
+
+*Knowledge should be accessible, too.*
+
+[**Honey Badger Guide to Iowa Small Claims Court**](https://github.com/James-HoneyBadger/HB_Iowa_Small_Claims_Guide) — an independent, open educational curriculum on Iowa small claims procedure and legal literacy. Currently a working educational project, not legal advice or an official court resource.
+
+## Ground rules
+
+- **Local-first where practical.** Prefer user-controlled storage, inspectable formats, and offline operation. Features that inherently need network access are documented by each project.
+- **AI is a tool, not a prerequisite.** Preserve dependable conventional workflows wherever AI is offered.
+- **Preservation matters.** Old data, old languages, and old computing ideas still have value.
+- **Open source and open knowledge.** Consult each repository's license for its specific terms.
+- **A sustainable hobby.** No commercial ambitions, mandatory subscriptions, or service-level promises. Development proceeds at a pace one maintainer can reasonably sustain.
+
+Thoughtful issues, corrections, and contributions are welcome. Explore the
+[full repository collection](https://github.com/James-HoneyBadger/?tab=repositories) for smaller experiments
+and works in progress. Consult individual project documentation for supported
+platforms, current capabilities, limitations, and release status.
+
+*Built for curiosity. Shared for usefulness.*
