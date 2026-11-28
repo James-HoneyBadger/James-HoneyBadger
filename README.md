@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/hb-classic-banner.svg" alt="Honey Badger Universe — Independent software for independent minds" width="960">
+</p>
+
 # Honey Badger Universe
 
 **An independent workshop for software preservation, personal sovereignty, and retro computing.**
@@ -36,6 +40,10 @@ useful, and under the control of the people who run it.
 *Knowledge should be accessible, too.*
 
 [**Honey Badger Guide to Iowa Small Claims Court**](https://github.com/James-HoneyBadger/HB_Iowa_Small_Claims_Guide) — an independent, open educational curriculum on Iowa small claims procedure and legal literacy. Currently a working educational project, not legal advice or an official court resource.
+
+## Contemporary Classic design
+
+The Honey Badger visual identity draws on classic desktop workstations: warm ivory, muted steel blue, subdued sage and brass, readable typography and familiar controls. Applications retain their own personalities while sharing a preference for clarity, accessibility and user control.
 
 ## Ground rules
 
