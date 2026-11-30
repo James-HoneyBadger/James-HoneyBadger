@@ -63,3 +63,7 @@ platforms, current capabilities, limitations, and release status.
 ## Security engineering
 
 The [Honey Badger Universe Security Standard (HBSS 1.0)](SECURITY-STANDARD.md) defines proportionate, repeatable security practices for the portfolio. Adoption is not an audit certificate; consult each project for verified controls and limitations.
+
+## Community conduct
+
+The [Honey Badger Universe Community Conduct Standard (HBCS 1.0)](CODE_OF_CONDUCT.md) complements our engineering, design and security standards. Constructive disagreement is welcome; harassment is not.
