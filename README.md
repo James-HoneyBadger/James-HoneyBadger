@@ -14,6 +14,27 @@ enjoyment of it.
 The projects share a simple philosophy: software should be understandable,
 useful, and under the control of the people who run it.
 
+## One retired developer. One cantankerous Honey Badger.
+
+The Honey Badger Universe is my personal workshop in retirement, not a company,
+institution, or commercial software operation. This GitHub portfolio is the
+undertaking of one person, driven by curiosity, experience, and the enjoyment
+of building useful things.
+
+I welcome contributors, acknowledge the work of upstream developers, and use
+modern tools, including AI assistance. None of that changes who directs this
+portfolio: its priorities, design decisions, and direction are mine, and I take
+responsibility for them.
+
+Constructive criticism and good-faith contributions are welcome. I reserve the
+right to decide what belongs in my projects, what I maintain, and what I pursue
+next, subject to applicable licenses and project commitments. There are no
+commercial obligations, guaranteed schedules, or promises of perpetual support.
+
+I'm a retired developer, an independent thinker, and a somewhat cantankerous
+Honey Badger. I build because I enjoy it, and share because others might find
+it useful.
+
 ## Personal sovereignty & digital preservation
 
 *Keep your records, finances, and knowledge under your own roof.*
