@@ -59,3 +59,7 @@ and works in progress. Consult individual project documentation for supported
 platforms, current capabilities, limitations, and release status.
 
 *Built for curiosity. Shared for usefulness.*
+
+## Security engineering
+
+The [Honey Badger Universe Security Standard (HBSS 1.0)](SECURITY-STANDARD.md) defines proportionate, repeatable security practices for the portfolio. Adoption is not an audit certificate; consult each project for verified controls and limitations.
