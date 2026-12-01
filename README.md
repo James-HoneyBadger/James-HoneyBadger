@@ -54,7 +54,7 @@ it useful.
 | :--- | :--- |
 | [**Time Warp Universe**](https://github.com/James-HoneyBadger/Time_Warp_Universe) | A unified desktop programming and debugging environment for ten classic languages — BASIC, APL, Logo, PILOT, FOCAL, Forth, Scheme, COMAL, REXX, and Smalltalk — alongside retro virtual machines. C++20, Qt 6, WebAssembly. |
 | [**Mellivora OS**](https://github.com/James-HoneyBadger/Mellivora_OS) | A from-scratch 32-bit x86 hobby operating system, with its own filesystem, user-mode execution, shell, and extensive userland. NASM and C. |
-| [**Pico/OS**](https://github.com/James-HoneyBadger/Mellivora_OS_PicoCalc) | An independent handheld operating environment for Clockwork PicoCalc with a shell, microSD storage, productivity tools, BASIC, Tiny C, Forth and Wi-Fi on Pico 2 W. |
+| [**Pico/OS**](https://github.com/James-HoneyBadger/PicoOS) | An independent handheld operating environment for Clockwork PicoCalc with a shell, microSD storage, productivity tools, BASIC, Tiny C, Forth and Wi-Fi on Pico 2 W. |
 | [**Gizmo OS**](https://github.com/James-HoneyBadger/Gizmo_OS) | Native 65C02 operating environment for the RP6502 Picocomputer. |
 | [**TesseraGrid-Pico**](https://github.com/James-HoneyBadger/TesseraGrid-Pico) | Native cellular automata laboratory for Pico/OS, in development. |
 
