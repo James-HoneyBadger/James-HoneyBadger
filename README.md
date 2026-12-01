@@ -4,6 +4,8 @@
 
 # Honey Badger Universe
 
+*Honey Badger Universe LLC — formation pending.*
+
 **An independent workshop for software preservation, personal sovereignty, and retro computing.**
 
 I'm a retired applications developer who spent much of my career working with
@@ -16,10 +18,10 @@ useful, and under the control of the people who run it.
 
 ## One retired developer. One cantankerous Honey Badger.
 
-The Honey Badger Universe is my personal workshop in retirement, not a company,
-institution, or commercial software operation. This GitHub portfolio is the
-undertaking of one person, driven by curiosity, experience, and the enjoyment
-of building useful things.
+The Honey Badger Universe began as my personal workshop in retirement.
+Honey Badger Universe LLC is being formed as its organizational home in Iowa.
+The portfolio remains independently directed, driven by curiosity, experience,
+and the enjoyment of building useful things, rather than commercial growth.
 
 I welcome contributors, acknowledge the work of upstream developers, and use
 modern tools, including AI assistance. None of that changes who directs this
