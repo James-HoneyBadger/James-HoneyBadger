@@ -1,4 +1,4 @@
-# Honey Badger Universe Security Standard (HBSS) 1.0
+# Honey Badger Universe LLC Security Standard (HBSS) 1.0
 
 Status: adopted engineering baseline; adoption is not certification.
 

@@ -1,4 +1,4 @@
-# Honey Badger Universe Community Conduct Standard (HBCS) 1.0
+# Honey Badger Universe LLC Community Conduct Standard (HBCS) 1.0
 
 ## Our pledge
 
@@ -37,7 +37,7 @@ Severity and safety may justify skipping steps. Avoid retaliation and unnecessar
 
 ## Attribution
 
-Adapted from the Contributor Covenant, version 2.0 (https://www.contributor-covenant.org/version/2/0/code_of_conduct.html), and its Community Impact Guidelines inspired by Mozilla's enforcement ladder. Contributor Covenant is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). This adaptation changes wording, scope, reporting and enforcement to suit the Honey Badger Universe.
+Adapted from the Contributor Covenant, version 2.0 (https://www.contributor-covenant.org/version/2/0/code_of_conduct.html), and its Community Impact Guidelines inspired by Mozilla's enforcement ladder. Contributor Covenant is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). This adaptation changes wording, scope, reporting and enforcement to suit the Honey Badger Universe LLC.
 
 FAQ: https://www.contributor-covenant.org/faq
 Translations: https://www.contributor-covenant.org/translations
