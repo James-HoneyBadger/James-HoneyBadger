@@ -1,10 +1,8 @@
 <p align="center">
-  <img src="assets/hb-classic-banner.svg" alt="Honey Badger Universe — Independent software for independent minds" width="960">
+  <img src="assets/hb-classic-banner.svg" alt="Honey Badger Universe LLC — Independent software for independent minds" width="960">
 </p>
 
-# Honey Badger Universe
-
-**Honey Badger Universe LLC**
+# Honey Badger Universe LLC
 
 **An independent workshop for software preservation, personal sovereignty, and retro computing.**
 
@@ -18,7 +16,7 @@ useful, and under the control of the people who run it.
 
 ## One retired developer. One cantankerous Honey Badger.
 
-The Honey Badger Universe began as my personal workshop in retirement.
+The Honey Badger Universe LLC began as my personal workshop in retirement.
 Honey Badger Universe LLC is being formed as its organizational home in Iowa.
 The portfolio remains independently directed, driven by curiosity, experience,
 and the enjoyment of building useful things, rather than commercial growth.
@@ -105,8 +103,8 @@ platforms, current capabilities, limitations, and release status.
 
 ## Security engineering
 
-The [Honey Badger Universe Security Standard (HBSS 1.0)](SECURITY-STANDARD.md) defines proportionate, repeatable security practices for the portfolio. Adoption is not an audit certificate; consult each project for verified controls and limitations.
+The [Honey Badger Universe LLC Security Standard (HBSS 1.0)](SECURITY-STANDARD.md) defines proportionate, repeatable security practices for the portfolio. Adoption is not an audit certificate; consult each project for verified controls and limitations.
 
 ## Community conduct
 
-The [Honey Badger Universe Community Conduct Standard (HBCS 1.0)](CODE_OF_CONDUCT.md) complements our engineering, design and security standards. Constructive disagreement is welcome; harassment is not.
+The [Honey Badger Universe LLC Community Conduct Standard (HBCS 1.0)](CODE_OF_CONDUCT.md) complements our engineering, design and security standards. Constructive disagreement is welcome; harassment is not.
