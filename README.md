@@ -42,8 +42,8 @@ it useful.
 | Project | Purpose |
 | :--- | :--- |
 | [**HB Continuum**](https://github.com/James-HoneyBadger/HB_Continuum) | A personal archive and historical research workstation for email, documents, and social exports. Search, organize, and verify records without AI; optionally explore them with local Ollama. Python, Rust/Tauri, Vue, SQLite. |
-| [**HB Briefing**](https://github.com/James-HoneyBadger/HB_Briefing) | An RSS/Atom research toolkit for separating signals from noise, building cited dossiers, and following developments. Deterministic analysis with optional AI enrichment. |
-| [**Honey Ledger**](https://github.com/James-HoneyBadger/honey-ledger) | A local-first personal finance desktop application with native Microsoft Money file import. Go and Electron. |
+| [**HB Sentinel**](https://github.com/James-HoneyBadger/HB_Sentinel) | Information monitoring and auditable research workstation: feed assessment, evidence tracking, dossiers, reports and optional AI enrichment. |
+| [**Honey Ledger**](https://github.com/James-HoneyBadger/HoneyLedger) | A local-first personal finance desktop application with native Microsoft Money file import. Go and Electron. |
 | [**HB SunRise**](https://github.com/James-HoneyBadger/HB_SunRise) | A standalone tool for recovering historical Microsoft Money data into usable formats, with desktop and command-line interfaces. |
 
 ## Systems, programming languages & retro computing
@@ -52,17 +52,35 @@ it useful.
 
 | Project | Purpose |
 | :--- | :--- |
-| [**Time Warp Universe**](https://github.com/James-HoneyBadger/Time_Warp_Universe) | A unified desktop programming and debugging environment for ten classic languages — BASIC, APL, Logo, PILOT, FOCAL, Forth, Scheme, COMAL, REXX, and Smalltalk — alongside retro virtual machines. C++20, Qt 6, WebAssembly. |
-| [**Mellivora OS**](https://github.com/James-HoneyBadger/Mellivora_OS) | A from-scratch 32-bit x86 hobby operating system, with its own filesystem, user-mode execution, shell, and extensive userland. NASM and C. |
+| [**Time Warp Studio**](https://github.com/James-HoneyBadger/TimeWarpStudio) | Native Linux and browser programming workstation for ten classic languages, with debugging, graphics, executable generation and educational resources. |
+| [**Time Warp Classic**](https://github.com/James-HoneyBadger/TimeWarpClassic) | Lightweight nine-language IDE for desktop, browser and command line. |
+| [**HB Kestrel**](https://github.com/James-HoneyBadger/HB_Kestrel) | Two fictional home computers, based on the 6502 and 65C816, with machine-code ROMs and Rust emulation. |
+| [**COSMAC VIP / CHIP-8**](https://github.com/James-HoneyBadger/CHIP8) | Python COSMAC VIP emulator with CDP1802 firmware, CHIP-8 interpreter and sample programs. |
+| [**Lashon Studio**](https://github.com/James-HoneyBadger/LashonStudio) | Programming language construction framework with PEG parsing and multiple code generation backends. |
+| [**Mellivora OS**](https://github.com/James-HoneyBadger/MellivoraOS) | A from-scratch 32-bit x86 hobby operating system, with its own filesystem, user-mode execution, shell, and extensive userland. NASM and C. |
 | [**Pico/OS**](https://github.com/James-HoneyBadger/PicoOS) | An independent handheld operating environment for Clockwork PicoCalc with a shell, microSD storage, productivity tools, BASIC, Tiny C, Forth and Wi-Fi on Pico 2 W. |
-| [**Gizmo OS**](https://github.com/James-HoneyBadger/Gizmo_OS) | Native 65C02 operating environment for the RP6502 Picocomputer. |
-| [**TesseraGrid-Pico**](https://github.com/James-HoneyBadger/TesseraGrid-Pico) | Native cellular automata laboratory for Pico/OS, in development. |
+| [**Gizmo OS**](https://github.com/James-HoneyBadger/GizmoOS) | Native 65C02 operating environment for the RP6502 Picocomputer. |
+| [**TesseraGrid-Pico**](https://github.com/James-HoneyBadger/TesseraGridPico) | Planned native cellular automata laboratory for Pico/OS; engineering setup, no working firmware claimed. |
+
+## Simulation, creative tools & utilities
+
+| Project | Purpose |
+| :--- | :--- |
+| [**Tessera Grid**](https://github.com/James-HoneyBadger/TesseraGrid) | Native cellular automata simulation laboratory. |
+| [**Loresmith**](https://github.com/James-HoneyBadger/LoreSmith) | Interactive fiction authoring and playback suite. |
+| [**Gimlet Works**](https://github.com/James-HoneyBadger/GimletWorks) | System administration, cryptography and metadata privacy workbench. |
+| [**Ratel Forge**](https://github.com/James-HoneyBadger/RatelForge) | Linux developer workstation provisioning across seven distribution families. |
+| [**Iago**](https://github.com/James-HoneyBadger/Iago) | Desktop Reversi game with multiple difficulty levels. |
+| [**Pebble Pal**](https://github.com/James-HoneyBadger/PebblePal) | Virtual pet stone companion. |
+| [**Gulf of Mexico**](https://github.com/James-HoneyBadger/GulfOfMexico) | Experimental esoteric programming language. |
+| [**Lake Ontario BASIC**](https://github.com/James-HoneyBadger/LakeOntario) | Satirical BASIC-inspired programming language. |
+| [**HB DataSlate**](https://github.com/James-HoneyBadger/HB_DataSlate) | PDF and drawing markup, measurement and revision comparison project derived from OpenAEC open-pdf-studio; consult project documentation for upstream and downstream distinctions. |
 
 ## Open education
 
 *Knowledge should be accessible, too.*
 
-[**Honey Badger Guide to Iowa Small Claims Court**](https://github.com/James-HoneyBadger/HB_Iowa_Small_Claims_Guide) — an independent, open educational curriculum on Iowa small claims procedure and legal literacy. Currently a working educational project, not legal advice or an official court resource.
+[**Honey Badger Guide to Iowa Small Claims Court**](https://github.com/James-HoneyBadger/HB_IowaSmallClaimsGuide) — an independent, open educational curriculum on Iowa small claims procedure and legal literacy. Currently a working educational project, not legal advice or an official court resource.
 
 ## Contemporary Classic design
 
