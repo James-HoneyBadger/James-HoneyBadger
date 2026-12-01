@@ -4,7 +4,7 @@
 
 # Honey Badger Universe
 
-*Honey Badger Universe LLC — formation pending.*
+**Honey Badger Universe LLC**
 
 **An independent workshop for software preservation, personal sovereignty, and retro computing.**
 
