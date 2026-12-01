@@ -22,7 +22,7 @@ Maintainers may moderate content and restrict participation to protect the commu
 
 ## Reporting and privacy
 
-Report conduct concerns privately to james@honey-badger.org. Witnesses may report as well as affected participants. Include relevant context and evidence where available; do not disclose unnecessary private information. Reports will be considered fairly as volunteer capacity permits, with information shared only as needed to assess and address the concern. Absolute confidentiality and response deadlines cannot be guaranteed.
+Report conduct concerns privately to james@amiga-fan.net. Witnesses may report as well as affected participants. Include relevant context and evidence where available; do not disclose unnecessary private information. Reports will be considered fairly as volunteer capacity permits, with information shared only as needed to assess and address the concern. Absolute confidentiality and response deadlines cannot be guaranteed.
 
 If a report concerns the maintainer or a conflict of interest prevents fair handling, use an uninvolved maintainer if available, or GitHub's abuse reporting service (https://support.github.com/contact/report-abuse). Security vulnerabilities should follow the project's SECURITY.md or an appropriate private reporting route.
 
