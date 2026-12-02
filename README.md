@@ -17,7 +17,7 @@ useful, and under the control of the people who run it.
 ## One retired developer. One cantankerous Honey Badger.
 
 The Honey Badger Universe LLC began as my personal workshop in retirement.
-Honey Badger Universe LLC is being formed as its organizational home in Iowa.
+Honey Badger Universe LLC was formed in Iowa on December 1, 2026.
 The portfolio remains independently directed, driven by curiosity, experience,
 and the enjoyment of building useful things, rather than commercial growth.
 
@@ -58,7 +58,7 @@ it useful.
 | [**COSMAC VIP / CHIP-8**](https://github.com/James-HoneyBadger/CHIP8) | Python COSMAC VIP emulator with CDP1802 firmware, CHIP-8 interpreter and sample programs. |
 | [**Lashon Studio**](https://github.com/James-HoneyBadger/LashonStudio) | Programming language construction framework with PEG parsing and multiple code generation backends. |
 | [**Mellivora OS**](https://github.com/James-HoneyBadger/MellivoraOS) | A from-scratch 32-bit x86 hobby operating system, with its own filesystem, user-mode execution, shell, and extensive userland. NASM and C. |
-| [**Pico/OS**](https://github.com/James-HoneyBadger/PicoOS) | An independent handheld operating environment for Clockwork PicoCalc with a shell, microSD storage, productivity tools, BASIC, Tiny C, Forth and Wi-Fi on Pico 2 W. |
+| [**Pico/OS**](https://github.com/James-HoneyBadger/PicoOS) | An independent handheld operating environment for Clockwork PicoCalc with a shell, microSD storage, productivity tools, BASIC, Tiny C and Forth; Pico 2 W wireless networking is undergoing hardware qualification. |
 | [**Gizmo OS**](https://github.com/James-HoneyBadger/GizmoOS) | Native 65C02 operating environment for the RP6502 Picocomputer. |
 | [**TesseraGrid-Pico**](https://github.com/James-HoneyBadger/TesseraGridPico) | Planned native cellular automata laboratory for Pico/OS; engineering setup, no working firmware claimed. |
 
@@ -66,8 +66,8 @@ it useful.
 
 | Project | Purpose |
 | :--- | :--- |
-| [**Tessera Grid**](https://github.com/James-HoneyBadger/TesseraGrid) | Native cellular automata simulation laboratory. |
-| [**Loresmith**](https://github.com/James-HoneyBadger/LoreSmith) | Interactive fiction authoring and playback suite. |
+| [**TesseraGrid**](https://github.com/James-HoneyBadger/TesseraGrid) | Native cellular automata simulation laboratory. |
+| [**LoreSmith**](https://github.com/James-HoneyBadger/LoreSmith) | Interactive fiction authoring and playback suite. |
 | [**Gimlet Works**](https://github.com/James-HoneyBadger/GimletWorks) | System administration, cryptography and metadata privacy workbench. |
 | [**Ratel Forge**](https://github.com/James-HoneyBadger/RatelForge) | Linux developer workstation provisioning across seven distribution families. |
 | [**Iago**](https://github.com/James-HoneyBadger/Iago) | Desktop Reversi game with multiple difficulty levels. |
