@@ -14,26 +14,50 @@ enjoyment of it.
 The projects share a simple philosophy: software should be understandable,
 useful, and under the control of the people who run it.
 
-## One retired developer. One cantankerous Honey Badger.
+## Philosophy & Open Source Commitment
 
-The Honey Badger Universe LLC began as my personal workshop in retirement.
-Honey Badger Universe LLC was formed in Iowa on December 1, 2026.
-The portfolio remains independently directed, driven by curiosity, experience,
-and the enjoyment of building useful things, rather than commercial growth.
+**Built to last. Built to tinker with. Built because it's fun.**
 
-I welcome contributors, acknowledge the work of upstream developers, and use
-modern tools, including AI assistance. None of that changes who directs this
-portfolio: its priorities, design decisions, and direction are mine, and I take
-responsibility for them.
+Honey Badger Universe LLC is the personal software workshop of a retired
+programmer who apparently hasn't quite figured out the retirement part.
 
-Constructive criticism and good-faith contributions are welcome. I reserve the
-right to decide what belongs in my projects, what I maintain, and what I pursue
-next, subject to applicable licenses and project commitments. There are no
-commercial obligations, guaranteed schedules, or promises of perpetual support.
+It's not a startup, a SaaS company, or an attempt to build the next
+technological empire. The LLC, formed in Iowa on December 1, 2026, is
+simply a bit of legal housekeeping. The projects themselves are born out
+of curiosity, an appreciation for old and new technology, and the occasional
+irresistible urge to see whether something can be made to work.
 
-I'm a retired developer, an independent thinker, and a somewhat cantankerous
-Honey Badger. I build because I enjoy it, and share because others might find
-it useful.
+Why build an operating system, connect wildly different computers, or port
+an application to an obscure platform? Sometimes, the best answer is simply
+*because it's there*.
+
+### A few guiding principles
+
+- **Your hardware. Your data. Your business.** Software should run locally, use open and inspectable formats, and remain under your control. No mandatory accounts, subscriptions, telemetry, cloud lock-in, or unnecessary phone-home nonsense.
+- **Traditional computing first. AI optional.** Conventional, deterministic, auditable software remains the foundation. Optional AI features should use user-controlled local models. The software should remain useful without AI; see each project's documentation for its current implementation.
+- **Open source in the genuine sense.** Public projects use standard OSI-approved licenses, with the exact terms in each repository's `LICENSE` file. Explore the code, modify it, fork it, improve it, or take it in an entirely different direction. That's part of the fun.
+- **Independence and interoperability.** Projects should stand on their own while being able to work together. Local networking, documented interfaces, and open protocols are encouraged. No mandatory cloud dependencies.
+- **Preservation matters.** Older computers, unusual architectures, and unconventional operating systems deserve a little attention, too. Not everything needs to be new to be interesting or useful.
+- **A hobbyist's pace.** There are no investors, commercial deadlines, service-level agreements, or quarterly growth targets. Development happens when curiosity, time, and enthusiasm permit. Bug reports, thoughtful contributions, packaging efforts, and forks are always welcome.
+
+### An open workshop
+
+The Honey Badger Universe is an ongoing experiment in building an independent,
+interconnected computing ecosystem across different hardware, operating systems,
+and generations of technology.
+
+I welcome contributors, acknowledge upstream developers, and use modern tools,
+including AI assistance. I direct the portfolio's priorities and design decisions,
+and take responsibility for them.
+
+There is no grand commercial plan behind it. I'm building things I enjoy,
+learning along the way, and sharing the results with anyone who might find them
+interesting or useful. If something here helps you, inspires another project,
+or simply makes you smile, all the better.
+
+**Retired from the profession. Not from the curiosity.**
+
+Happy tinkering! 🦡
 
 ## Personal sovereignty & digital preservation
 
@@ -46,6 +70,12 @@ it useful.
 | [**Honey Ledger**](https://github.com/James-HoneyBadger/HoneyLedger) | A local-first personal finance desktop application with native Microsoft Money file import. Go and Electron. |
 | [**HB SunRise**](https://github.com/James-HoneyBadger/HB_SunRise) | A standalone tool for recovering historical Microsoft Money data into usable formats, with desktop and command-line interfaces. |
 
+## Connecting the Honey Badger Universe
+
+| Project | Purpose |
+| :--- | :--- |
+| [**HB Link**](https://github.com/James-HoneyBadger/HB_Link) | Local communications, developer SDKs, and a macOS management hub for Mellivora/OS, Pico/OS and Gizmo/OS, with optional local HB Continuum integration. An evolving hobbyist ecosystem; see the repository for qualification status. |
+
 ## Systems, programming languages & retro computing
 
 *Explore the machinery beneath modern software, from bare metal to classic language runtimes.*
@@ -57,9 +87,9 @@ it useful.
 | [**HB Kestrel**](https://github.com/James-HoneyBadger/HB_Kestrel) | Two fictional home computers, based on the 6502 and 65C816, with machine-code ROMs and Rust emulation. |
 | [**COSMAC VIP / CHIP-8**](https://github.com/James-HoneyBadger/CHIP8) | Python COSMAC VIP emulator with CDP1802 firmware, CHIP-8 interpreter and sample programs. |
 | [**Lashon Studio**](https://github.com/James-HoneyBadger/LashonStudio) | Programming language construction framework with PEG parsing and multiple code generation backends. |
-| [**Mellivora OS**](https://github.com/James-HoneyBadger/MellivoraOS) | A from-scratch 32-bit x86 hobby operating system, with its own filesystem, user-mode execution, shell, and extensive userland. NASM and C. |
-| [**Pico/OS**](https://github.com/James-HoneyBadger/PicoOS) | An independent handheld operating environment for Clockwork PicoCalc with a shell, microSD storage, productivity tools, BASIC, Tiny C and Forth; Pico 2 W wireless networking is undergoing hardware qualification. |
-| [**Gizmo OS**](https://github.com/James-HoneyBadger/GizmoOS) | Native 65C02 operating environment for the RP6502 Picocomputer. |
+| [**Mellivora/OS**](https://github.com/James-HoneyBadger/Mellivora_OS) | A from-scratch 32-bit x86 hobby operating system, with its own filesystem, user-mode execution, shell, and extensive userland. NASM and C. |
+| [**Pico/OS**](https://github.com/James-HoneyBadger/Pico_OS) | An independent handheld operating environment for Clockwork PicoCalc with a shell, microSD storage, productivity tools, BASIC, Tiny C and Forth; Pico 2 W wireless networking is undergoing hardware qualification. |
+| [**Gizmo/OS**](https://github.com/James-HoneyBadger/Gizmo_OS) | Native 65C02 operating environment for the RP6502 Picocomputer. |
 | [**TesseraGrid-Pico**](https://github.com/James-HoneyBadger/TesseraGridPico) | Planned native cellular automata laboratory for Pico/OS; engineering setup, no working firmware claimed. |
 
 ## Simulation, creative tools & utilities
@@ -86,18 +116,13 @@ it useful.
 
 The Honey Badger visual identity draws on classic desktop workstations: warm ivory, muted steel blue, subdued sage and brass, readable typography and familiar controls. Applications retain their own personalities while sharing a preference for clarity, accessibility and user control.
 
-## Ground rules
-
-- **Local-first where practical.** Prefer user-controlled storage, inspectable formats, and offline operation. Features that inherently need network access are documented by each project.
-- **AI is a tool, not a prerequisite.** Preserve dependable conventional workflows wherever AI is offered.
-- **Preservation matters.** Old data, old languages, and old computing ideas still have value.
-- **Open source and open knowledge.** Consult each repository's license for its specific terms.
-- **A sustainable hobby.** No commercial ambitions, mandatory subscriptions, or service-level promises. Development proceeds at a pace one maintainer can reasonably sustain.
+## Explore the workshop
 
 Thoughtful issues, corrections, and contributions are welcome. Explore the
-[full repository collection](https://github.com/James-HoneyBadger/?tab=repositories) for smaller experiments
-and works in progress. Consult individual project documentation for supported
-platforms, current capabilities, limitations, and release status.
+[full repository collection](https://github.com/James-HoneyBadger/?tab=repositories)
+for smaller experiments and works in progress. Consult individual project
+documentation for supported platforms, capabilities, limitations, and release
+status.
 
 *Built for curiosity. Shared for usefulness.*
 
