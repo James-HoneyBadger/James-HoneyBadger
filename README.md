@@ -90,7 +90,7 @@ Happy tinkering! 🦡
 | [**Mellivora/OS**](https://github.com/James-HoneyBadger/Mellivora_OS) | A from-scratch 32-bit x86 hobby operating system, with its own filesystem, user-mode execution, shell, and extensive userland. NASM and C. |
 | [**Pico/OS**](https://github.com/James-HoneyBadger/Pico_OS) | An independent handheld operating environment for Clockwork PicoCalc with a shell, microSD storage, productivity tools, BASIC, Tiny C and Forth; Pico 2 W wireless networking is undergoing hardware qualification. |
 | [**Gizmo/OS**](https://github.com/James-HoneyBadger/Gizmo_OS) | Native 65C02 operating environment for the RP6502 Picocomputer. |
-| [**TesseraGrid-Pico**](https://github.com/James-HoneyBadger/TesseraGridPico) | Planned native cellular automata laboratory for Pico/OS; engineering setup, no working firmware claimed. |
+| [**TesseraGrid-Pico**](https://github.com/James-HoneyBadger/TesseraGrid_PicoOS) | Planned native cellular automata laboratory for Pico/OS; engineering setup, no working firmware claimed. |
 
 ## Simulation, creative tools & utilities
 
@@ -98,13 +98,13 @@ Happy tinkering! 🦡
 | :--- | :--- |
 | [**TesseraGrid**](https://github.com/James-HoneyBadger/TesseraGrid) | Native cellular automata simulation laboratory. |
 | [**LoreSmith**](https://github.com/James-HoneyBadger/LoreSmith) | Interactive fiction authoring and playback suite. |
-| [**Gimlet Works**](https://github.com/James-HoneyBadger/GimletWorks) | System administration, cryptography and metadata privacy workbench. |
+| [**HB Citadel**](https://github.com/James-HoneyBadger/HB_Citadel) | System administration, cryptography and metadata privacy workbench. |
 | [**Ratel Forge**](https://github.com/James-HoneyBadger/RatelForge) | Linux developer workstation provisioning across seven distribution families. |
 | [**Iago**](https://github.com/James-HoneyBadger/Iago) | Desktop Reversi game with multiple difficulty levels. |
 | [**Pebble Pal**](https://github.com/James-HoneyBadger/PebblePal) | Virtual pet stone companion. |
 | [**Gulf of Mexico**](https://github.com/James-HoneyBadger/GulfOfMexico) | Experimental esoteric programming language. |
 | [**Lake Ontario BASIC**](https://github.com/James-HoneyBadger/LakeOntario) | Satirical BASIC-inspired programming language. |
-| [**HB DataSlate**](https://github.com/James-HoneyBadger/HB_DataSlate) | PDF and drawing markup, measurement and revision comparison project derived from OpenAEC open-pdf-studio; consult project documentation for upstream and downstream distinctions. |
+| [**HB PDF Studio**](https://github.com/James-HoneyBadger/HB_PDF_Studio) | PDF and drawing markup, measurement and revision comparison project derived from OpenAEC open-pdf-studio; consult project documentation for upstream and downstream distinctions. |
 
 ## Open education
 
