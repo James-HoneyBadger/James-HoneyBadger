@@ -15,6 +15,3 @@ patches are welcome.
 The maintainer decides what to merge and maintain. There is no promised
 schedule. Forks and independent experiments are welcome under the
 applicable license.
-
-See the [workshop philosophy](https://github.com/James-HoneyBadger/James-HoneyBadger#philosophy--open-source-commitment)
-and [security standard](https://github.com/James-HoneyBadger/James-HoneyBadger/blob/main/SECURITY-STANDARD.md).
