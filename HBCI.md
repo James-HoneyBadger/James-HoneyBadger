@@ -1,6 +1,6 @@
 # HBCI 1.0 - practical continuous integration
 
-For the Honey Badger Universe solo-maintainer workshop (both GitHub accounts). CODE RED remains active until explicitly lifted.
+For the Honey Badger Universe solo-maintainer workshop (both GitHub accounts). Portfolio readiness is [CODE YELLOW](CODE-RED.md), with targeted CODE RED restrictions; follow the current readiness policy.
 
 - Ordinary PRs: run focused build, lint and regression tests for affected code. Keep the minimum supported runtime and representative current platforms covered. Keep docs/link checks meaningful; cosmetic spelling is not a merge gate.
 - Weekly or manually dispatched qualification: wider compatibility matrices, expensive packaging, performance and extended regression tests. Release-specific checks must still pass before publishing. Never remove data-integrity, security, firmware-size, filesystem, or meaningful correctness checks to hide a failure.
