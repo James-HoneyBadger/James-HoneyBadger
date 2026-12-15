@@ -3,7 +3,7 @@
 Retired client/server applications developer and owner of [Honey Badger Universe LLC](https://github.com/HoneyBadgerUniverseLLC).
 
 > **Because it works.**<br>
-> *Complaints will be mapped to /dev/null.*
+> <img src="assets/complaints-comic-sans.png" width="348" alt="Complaints will be mapped to /dev/null.">
 >
 > — James Temple, Chief Heretic 🦡
 
