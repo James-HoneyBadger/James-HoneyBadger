@@ -2,6 +2,11 @@
 
 Retired client/server applications developer and owner of [Honey Badger Universe LLC](https://github.com/HoneyBadgerUniverseLLC).
 
+> **Because it works.**<br>
+> *Complaints will be mapped to /dev/null.*
+>
+> — James Temple, Chief Heretic 🦡
+
 ## [Honey Badger Universe LLC — my software projects](https://github.com/HoneyBadgerUniverseLLC)
 
 Many projects formerly hosted under James-HoneyBadger now live under my LLC. I remain the developer and owner of the company. Same developer, same projects, new home.
