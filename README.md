@@ -2,13 +2,17 @@
 
 I’m a retired client/server applications developer in Iowa. I spent part of my career writing COBOL on an IBM 3090, then moved on to PeopleSoft and C#. These days I write whatever sounds like fun.
 
+I also own **[Honey Badger Universe LLC](https://github.com/HoneyBadgerUniverseLLC)**, my home for operating systems, retrocomputing projects and development tools.
+
+[Honey Badger Universe website](https://honeybadgeruniverse.com/) · [Personal website](https://james-honeybadger.github.io/)
+
 In 1981, I wrote a PILOT editor and interpreter for my father’s KIM-1. Forty-five years later, I got the handwritten machine-code listings running again. Now I can run the same program on my Mac.
 
-## Apple projects
+## Personal Apple projects
 
-**[HB PILOT](https://github.com/James-HoneyBadger/HB_PILOT)** brings FREDDIE PILOT to macOS. You can step through a modern PILOT program or browse the 29 photographs of my original listings. I’m working on an iPad edition and a new dialect called PILOT II.
+**[HB PILOT](https://github.com/James-HoneyBadger/HB_PILOT)** brings FREDDIE PILOT to macOS. You can step through a modern PILOT program or browse the 29 photographs of my original listings. This edition is for macOS. The [cross-platform HB PILOT project](https://github.com/HoneyBadgerUniverseLLC/HB_PILOT) lives under the LLC.
 
-**[TesseraGrid Lab](https://github.com/James-HoneyBadger/Tessera_Grid_Apple)** lets you draw a pattern on an iPhone or iPad and watch it evolve. Start with Conway’s Game of Life, try Langton’s Ant or make up your own rules.
+**[TesseraGrid Lab](https://github.com/James-HoneyBadger/Tessera_Grid_Apple)** lets you draw a pattern on an iPhone or iPad and watch it evolve. Start with Conway’s Game of Life, try Langton’s Ant or make up your own rules. It uses the LLC’s [TesseraGrid](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid) engine.
 
 [![Download TesseraGrid Lab on the App Store](https://raw.githubusercontent.com/James-HoneyBadger/Tessera_Grid_Apple/main/docs/assets/app-store.svg)](https://apps.apple.com/us/app/tesseragrid-lab/id6846962721)
 
@@ -16,12 +20,18 @@ In 1981, I wrote a PILOT editor and interpreter for my father’s KIM-1. Forty-f
 
 ## Also on my desk
 
-- **[Operation Honey Bee](https://github.com/James-HoneyBadger/Operation_Honey_Bee)** — How far can I push Windows 2000? So far I’ve compiled C programs from Bash and cloned one of my own GitHub repositories from inside Windows 2000.
+- **[Operation Honey Bee](https://github.com/James-HoneyBadger/Operation_Honey_Bee)** — How far can I push Windows 2000? So far I’ve compiled C programs from Bash and cloned one of my own GitHub repositories from inside Windows 2000. The related [HB Windows 2000](https://github.com/HoneyBadgerUniverseLLC/HB_Windows_2000) project is the LLC’s home for software and compatibility work.
 - **[Iowa Small Claims Guide](https://github.com/James-HoneyBadger/HB_IowaSmallClaimsGuide)** — An independent educational project covering the process from filing through judgment.
 
-I also own [Honey Badger Universe LLC](https://github.com/HoneyBadgerUniverseLLC). That’s where I keep my operating systems, retrocomputing projects and development tools, including [Satchel/OS](https://github.com/HoneyBadgerUniverseLLC/Satchel_OS) and [Time Warp Studio](https://github.com/HoneyBadgerUniverseLLC/Time_Warp_Studio).
+## Honey Badger Universe LLC
 
-[Personal repositories](https://github.com/James-HoneyBadger?tab=repositories) · [LLC repositories](https://github.com/orgs/HoneyBadgerUniverseLLC/repositories) · [LLC website](https://honeybadgeruniverse.com/) · [Personal website](https://james-honeybadger.github.io/)
+Most of my operating systems and larger software projects live in the organization, including:
+
+- [Time Warp Studio](https://github.com/HoneyBadgerUniverseLLC/Time_Warp_Studio) — a development environment for classic programming languages.
+- [TesseraGrid](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid) — cellular automata on everything from modern desktops to retro hardware.
+- [Mellivora/OS](https://github.com/HoneyBadgerUniverseLLC/Mellivora_OS), [Satchel/OS](https://github.com/HoneyBadgerUniverseLLC/Satchel_OS), [Gizmo/OS](https://github.com/HoneyBadgerUniverseLLC/Gizmo_OS) and [Vega/OS](https://github.com/HoneyBadgerUniverseLLC/Vega_OS) — operating system experiments for PCs and small computers.
+
+[Personal repositories](https://github.com/James-HoneyBadger?tab=repositories) · [LLC repositories](https://github.com/orgs/HoneyBadgerUniverseLLC/repositories)
 
 ---
 
