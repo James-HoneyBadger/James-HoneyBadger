@@ -21,7 +21,7 @@ In 1981, I wrote a PILOT editor and interpreter for my father’s KIM-1. Forty-f
 
 I also own [Honey Badger Universe LLC](https://github.com/HoneyBadgerUniverseLLC). That’s where I keep my operating systems, retrocomputing projects and development tools, including [Satchel/OS](https://github.com/HoneyBadgerUniverseLLC/Satchel_OS) and [Time Warp Studio](https://github.com/HoneyBadgerUniverseLLC/Time_Warp_Studio).
 
-[Personal repositories](https://github.com/James-HoneyBadger?tab=repositories) · [LLC repositories](https://github.com/orgs/HoneyBadgerUniverseLLC/repositories) · [Personal website](https://james-honeybadger.github.io/)
+[Personal repositories](https://github.com/James-HoneyBadger?tab=repositories) · [LLC repositories](https://github.com/orgs/HoneyBadgerUniverseLLC/repositories) · [LLC website](https://honeybadgeruniverse.com/) · [Personal website](https://james-honeybadger.github.io/)
 
 ---
 
