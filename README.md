@@ -18,6 +18,8 @@ In 1981, I wrote a PILOT editor and interpreter for my father’s KIM-1. Forty-f
 
 **[Pebble Pal](https://github.com/James-HoneyBadger/Pebble_Pal_iPhone)** is a pet rock for your iPhone. You can name it, keep a journal and play mini-games. Yes, it’s a rock.
 
+**[Tessera Bloom](https://github.com/James-HoneyBadger/Tessera_Bloom)** is an independent pocket garden of living cellular patterns for iPhone, iPad and Apple Watch.
+
 ## Also on my desk
 
 - **[Operation Honey Bee](https://github.com/James-HoneyBadger/Operation_Honey_Bee)** — How far can I push Windows 2000? So far I’ve compiled C programs from Bash and cloned one of my own GitHub repositories from inside Windows 2000. The related [HB Windows 2000](https://github.com/HoneyBadgerUniverseLLC/HB_Windows_2000) project is the LLC’s home for software and compatibility work.
@@ -31,7 +33,7 @@ Most of my operating systems and larger software projects live in the organizati
 - [TesseraGrid](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid) — cellular automata on everything from modern desktops to retro hardware.
 - [Mellivora/OS](https://github.com/HoneyBadgerUniverseLLC/Mellivora_OS), [Satchel/OS](https://github.com/HoneyBadgerUniverseLLC/Satchel_OS), [Gizmo/OS](https://github.com/HoneyBadgerUniverseLLC/Gizmo_OS) and [Vega/OS](https://github.com/HoneyBadgerUniverseLLC/Vega_OS) — operating system experiments for PCs and small computers.
 
-[Personal repositories](https://github.com/James-HoneyBadger?tab=repositories) · [LLC repositories](https://github.com/orgs/HoneyBadgerUniverseLLC/repositories)
+[Project directory](https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/PROJECTS.md) · [Personal repositories](https://github.com/James-HoneyBadger?tab=repositories) · [LLC repositories](https://github.com/orgs/HoneyBadgerUniverseLLC/repositories)
 
 ---
 
