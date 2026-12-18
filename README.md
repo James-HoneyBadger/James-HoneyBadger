@@ -40,3 +40,7 @@ Most of my operating systems and larger software projects live in the organizati
 > <img src="assets/complaints-comic-sans.png" width="348" alt="Complaints will be mapped to /dev/null.">
 >
 > — James Temple, Chief Heretic 🦡
+
+## Licensing
+
+Selected original written profile and governance text is CC BY 4.0. See [NOTICE.md](NOTICE.md).
