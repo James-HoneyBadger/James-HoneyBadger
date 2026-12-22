@@ -2,7 +2,7 @@
 
 I’m a retired client/server applications developer in Iowa. I spent part of my career writing COBOL on an IBM 3090, then moved on to PeopleSoft and C#. These days I write whatever sounds like fun.
 
-I also own **[Honey Badger Universe LLC](https://github.com/HoneyBadgerUniverseLLC)**, my home for operating systems, retrocomputing projects and development tools.
+I also own **[Honey Badger Universe LLC](https://github.com/HoneyBadgerUniverseLLC)**, my home for operating systems, retrocomputing, development tools and local-first applications. My guiding principles are simple: local-first, offline-by-default, and deterministic first, AI optional.
 
 [Honey Badger Universe website](https://honeybadgeruniverse.com/) · [Personal website](https://james-honeybadger.github.io/)
 
@@ -16,22 +16,25 @@ In 1981, I wrote a PILOT editor and interpreter for my father’s KIM-1. Forty-f
 
 [![Download TesseraGrid Lab on the App Store](https://raw.githubusercontent.com/James-HoneyBadger/Tessera_Grid_Apple/main/docs/assets/app-store.svg)](https://apps.apple.com/us/app/tesseragrid-lab/id6846962721)
 
-**[Pebble Pal](https://github.com/James-HoneyBadger/Pebble_Pal_iPhone)** is a pet rock for your iPhone. You can name it, keep a journal and play mini-games. Yes, it’s a rock.
+**[Pebble Pal](https://github.com/James-HoneyBadger/Pebble_Pal_iPhone)** is a pet rock for iPhone and Apple Watch. Care for your pebble, explore outings, collect keepsakes, play mini-games and join friends nearby. Yes, it’s a rock. [Available on the App Store](https://apps.apple.com/us/app/pebble-pal/id6847649774).
 
 **[Tessera Bloom](https://github.com/James-HoneyBadger/Tessera_Bloom)** is an independent pocket garden of living cellular patterns for iPhone, iPad and Apple Watch.
 
 ## Also on my desk
 
-- **[Operation Honey Bee](https://github.com/James-HoneyBadger/Operation_Honey_Bee)** — How far can I push Windows 2000? So far I’ve compiled C programs from Bash and cloned one of my own GitHub repositories from inside Windows 2000. The related [HB Windows 2000](https://github.com/HoneyBadgerUniverseLLC/HB_Windows_2000) project is the LLC’s home for software and compatibility work.
+- **[Project Brassyn](https://github.com/James-HoneyBadger/Project_Brassyn)** (formerly Operation Honey Bee) — What if 32-bit Windows 2000 Professional had continued to evolve? An independent, original compatibility and modernization experiment, with SP5 as the published research baseline and an SP6–SP10 roadmap. [HB Windows 2000](https://github.com/HoneyBadgerUniverseLLC/HB_Windows_2000) is the companion native application portfolio.
 - **[Iowa Small Claims Guide](https://github.com/James-HoneyBadger/HB_IowaSmallClaimsGuide)** — An independent educational project covering the process from filing through judgment.
 
 ## Honey Badger Universe LLC
 
 Most of my operating systems and larger software projects live in the organization, including:
 
-- [Time Warp Studio](https://github.com/HoneyBadgerUniverseLLC/Time_Warp_Studio) — a development environment for classic programming languages.
+- [Time Warp Studio](https://github.com/HoneyBadgerUniverseLLC/Time_Warp_Studio) — a local-first IDE for ten classic programming languages, with integrated editing, debugging, graphics and sound.
 - [TesseraGrid](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid) — cellular automata on everything from modern desktops to retro hardware.
-- [Mellivora/OS](https://github.com/HoneyBadgerUniverseLLC/Mellivora_OS), [Satchel/OS](https://github.com/HoneyBadgerUniverseLLC/Satchel_OS), [Gizmo/OS](https://github.com/HoneyBadgerUniverseLLC/Gizmo_OS) and [Vega/OS](https://github.com/HoneyBadgerUniverseLLC/Vega_OS) — operating system experiments for PCs and small computers.
+- [Satchel/OS](https://github.com/HoneyBadgerUniverseLLC/Satchel_OS) — a self-contained operating system for Clockwork PicoCalc, with programming languages, a file manager, an editor and the Burrows Micro desktop.
+- [Mellivora/OS](https://github.com/HoneyBadgerUniverseLLC/Mellivora_OS), [Gizmo/OS](https://github.com/HoneyBadgerUniverseLLC/Gizmo_OS) and [Vega/OS](https://github.com/HoneyBadgerUniverseLLC/Vega_OS) — original operating system projects for PCs and small computers.
+- [Farthing Register](https://github.com/HoneyBadgerUniverseLLC/Farthing_Register) (formerly Honey Ledger) — local-first personal finance software with Microsoft Money migration support.
+- [HB SunRise](https://github.com/HoneyBadgerUniverseLLC/HB_SunRise) — recover and export supported historical Microsoft Money data without modifying the original files.
 
 [Project directory](https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/PROJECTS.md) · [Personal repositories](https://github.com/James-HoneyBadger?tab=repositories) · [LLC repositories](https://github.com/orgs/HoneyBadgerUniverseLLC/repositories)
 
