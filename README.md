@@ -24,7 +24,7 @@ In 1981, I wrote a PILOT editor and interpreter for my father’s KIM-1. Forty-f
 
 **[Nimble/OS 1.0.1](https://github.com/James-HoneyBadger/Nimble_OS)** runs directly on an Arduino UNO R3 in native C. It includes **TesseraGrid Nano**: Conway’s Game of Life on a MAX7219 matrix — 64 pixels, 2 KiB of system RAM and an eight-byte Life grid. Both the MAX7219 and hardened 1602 LCD keypad profiles passed owner-confirmed physical functional tests, 30-minute endurance runs and three cold boots each on Arduino UNO R3. LCD qualification used a 1 kΩ series resistor on D10; consult the wiring guide before connecting a shield. MIT licensed.
 
-[Official 1.0.1 release and firmware](https://github.com/James-HoneyBadger/Nimble_OS/releases/tag/v1.0.1) · [Stabilized hardware demonstration (12-second MP4)](https://github.com/James-HoneyBadger/Nimble_OS/releases/download/v1.0.1/Nimble-OS-TesseraGrid-Nano-Hardware-Demo.mp4)
+[Official 1.0.1 release and firmware](https://github.com/James-HoneyBadger/Nimble_OS/releases/tag/v1.0.1) · [Original hardware demonstration (12-second MP4)](https://github.com/James-HoneyBadger/Nimble_OS/releases/download/v1.0.1/Nimble-OS-TesseraGrid-Nano-Original-Demo.mp4)
 
 ## Also on my desk
 
