@@ -20,6 +20,12 @@ In 1981, I wrote a PILOT editor and interpreter for my father’s KIM-1. Forty-f
 
 **[Tessera Bloom](https://github.com/James-HoneyBadger/Tessera_Bloom)** is an independent pocket garden of living cellular patterns for iPhone, iPad and Apple Watch.
 
+## Personal embedded projects
+
+**[Nimble/OS 1.0.0](https://github.com/James-HoneyBadger/Nimble_OS)** runs directly on an Arduino UNO R3 in native C. It includes **TesseraGrid Nano**: Conway’s Game of Life on a MAX7219 matrix — 64 pixels, 2 KiB of system RAM and an eight-byte Life grid. The MAX7219 firmware passed emulator testing and was verified on my physical hardware. MIT licensed.
+
+[Official 1.0.0 release and firmware](https://github.com/James-HoneyBadger/Nimble_OS/releases/tag/v1.0.0) · [Stabilized hardware demonstration (12-second MP4)](https://github.com/James-HoneyBadger/Nimble_OS/releases/download/v1.0.0/Nimble-OS-TesseraGrid-Nano-Hardware-Demo.mp4)
+
 ## Also on my desk
 
 - **[Project Brassyn](https://github.com/James-HoneyBadger/Project_Brassyn)** (formerly Operation Honey Bee) — What if 32-bit Windows 2000 Professional had continued to evolve? An independent, original compatibility and modernization experiment, with SP5 as the published research baseline and an SP6–SP10 roadmap. [HB Windows 2000](https://github.com/HoneyBadgerUniverseLLC/HB_Windows_2000) is the companion native application portfolio.
