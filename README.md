@@ -32,8 +32,8 @@ In 1981, I wrote a PILOT editor and interpreter for my father’s KIM-1. Forty-f
 - **[HB Odyssey](https://github.com/James-HoneyBadger/HB_Odyssey)** — HP 620LX emulation and bring-your-own-ROM tooling.
 - **[TesseraGrid for TempleOS](https://github.com/James-HoneyBadger/TesseraGrid_TempleOS)** and **[Debian GNU/Hurd](https://github.com/James-HoneyBadger/TesseraGrid_Debian_GNU_Hurd)** — personal platform ports of TesseraGrid.
 
-- **[Project Brassyn](https://github.com/James-HoneyBadger/Project_Brassyn)** (formerly Operation Honey Bee) — What if 32-bit Windows 2000 Professional had continued to evolve? An independent, original compatibility and modernization experiment, with SP5 as the published research baseline and an SP6–SP10 roadmap. [HB Windows 2000](https://github.com/HoneyBadgerUniverseLLC/HB_Windows_2000) is the companion native application portfolio.
-- **[Iowa Small Claims Guide](https://github.com/James-HoneyBadger/HB_IowaSmallClaimsGuide)** — An independent educational project covering the process from filing through judgment.
+- **[Project Brassyn](https://github.com/James-HoneyBadger/Project_Brassyn)** (formerly Operation Honey Bee) — What if 32-bit Windows 2000 Professional had continued to evolve? An independent, original compatibility and modernization experiment, with a source-only SP7 release and a bring-your-own-licensed-Windows-media policy.
+- **Iowa Small Claims Guide** (not currently listed publicly) — An independent educational project covering the process from filing through judgment.
 
 ## Honey Badger Universe LLC
 
@@ -46,7 +46,7 @@ Most of my operating systems and larger software projects live in the organizati
 - [Farthing Register](https://github.com/HoneyBadgerUniverseLLC/Farthing_Register) (formerly Honey Ledger) — local-first personal finance software with Microsoft Money migration support.
 - [HB SunRise](https://github.com/HoneyBadgerUniverseLLC/HB_SunRise) — recover and export supported historical Microsoft Money data without modifying the original files.
 
-[Project directory](https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/PROJECTS.md) · [Personal repositories](https://github.com/James-HoneyBadger?tab=repositories) · [LLC repositories](https://github.com/orgs/HoneyBadgerUniverseLLC/repositories)
+[LLC project directory](https://honeybadgeruniverse.com/) · [Personal project directory](https://james-honeybadger.github.io/) · [Personal repositories](https://github.com/James-HoneyBadger?tab=repositories) · [LLC repositories](https://github.com/orgs/HoneyBadgerUniverseLLC/repositories)
 
 ---
 
