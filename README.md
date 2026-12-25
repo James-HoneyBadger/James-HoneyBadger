@@ -28,6 +28,10 @@ In 1981, I wrote a PILOT editor and interpreter for my father’s KIM-1. Forty-f
 
 ## Also on my desk
 
+- **[HB Wayfarer](https://github.com/James-HoneyBadger/HB_Wayfarer)** — preserving an original HP 620LX palmtop and NetBSD/hpcsh.
+- **[HB Odyssey](https://github.com/James-HoneyBadger/HB_Odyssey)** — HP 620LX emulation and bring-your-own-ROM tooling.
+- **[TesseraGrid for TempleOS](https://github.com/James-HoneyBadger/TesseraGrid_TempleOS)** and **[Debian GNU/Hurd](https://github.com/James-HoneyBadger/TesseraGrid_Debian_GNU_Hurd)** — personal platform ports of TesseraGrid.
+
 - **[Project Brassyn](https://github.com/James-HoneyBadger/Project_Brassyn)** (formerly Operation Honey Bee) — What if 32-bit Windows 2000 Professional had continued to evolve? An independent, original compatibility and modernization experiment, with SP5 as the published research baseline and an SP6–SP10 roadmap. [HB Windows 2000](https://github.com/HoneyBadgerUniverseLLC/HB_Windows_2000) is the companion native application portfolio.
 - **[Iowa Small Claims Guide](https://github.com/James-HoneyBadger/HB_IowaSmallClaimsGuide)** — An independent educational project covering the process from filing through judgment.
 
