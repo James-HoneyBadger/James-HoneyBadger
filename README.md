@@ -4,7 +4,7 @@ I’m a retired client/server applications developer in Iowa. I spent part of my
 
 I also own **[Honey Badger Universe LLC](https://github.com/HoneyBadgerUniverseLLC)**, my home for operating systems, retrocomputing, development tools and local-first applications. My guiding principles are simple: local-first, offline-by-default, and deterministic first, AI optional.
 
-[Honey Badger Universe website](https://honeybadgeruniverse.com/) · [Personal website](https://james-honeybadger.github.io/)
+[Honey Badger Universe website](https://honeybadgeruniverse.com/) · [Personal website](https://james-honeybadger.github.io/) · [HBU Discord community](https://discord.gg/Vu2sq8WYbN)
 
 In 1981, I wrote a PILOT editor and interpreter for my father’s KIM-1. Forty-five years later, I got the handwritten machine-code listings running again. Now I can run the same program on my Mac.
 
