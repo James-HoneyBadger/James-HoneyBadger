@@ -8,7 +8,22 @@ I also own **[Honey Badger Universe LLC](https://github.com/HoneyBadgerUniverseL
 
 In 1981, I wrote a PILOT editor and interpreter for my father’s KIM-1. Forty-five years later, I got the handwritten machine-code listings running again. Now I can run the same program on my Mac.
 
-## Personal Apple projects
+## Retrocomputing & preservation
+
+- **[Project Brassyn](https://github.com/James-HoneyBadger/Project_Brassyn)** (formerly Operation Honey Bee) — What if 32-bit Windows 2000 Professional had continued to evolve? An independent, original compatibility and modernization experiment, with a source-only SP7 release and a bring-your-own-licensed-Windows-media policy.
+- **[FREDDIE PILOT 1981](https://github.com/James-HoneyBadger/Freddie_PILOT_1981)** — my recovered 6502 PILOT editor and interpreter, restored for the original KIM-1 environment.
+- **[HB Wayfarer](https://github.com/James-HoneyBadger/HB_Wayfarer)** — preserving an original HP 620LX palmtop and NetBSD/hpcsh.
+- **[HB Odyssey](https://github.com/James-HoneyBadger/HB_Odyssey)** — HP 620LX emulation and bring-your-own-ROM tooling.
+
+## Experimental platforms
+
+**[Nimble/OS 1.0.1](https://github.com/James-HoneyBadger/Nimble_OS)** runs directly on an Arduino UNO R3 in native C. It includes **TesseraGrid Nano**: Conway’s Game of Life on a MAX7219 matrix — 64 pixels, 2 KiB of system RAM and an eight-byte Life grid. Both the MAX7219 and hardened 1602 LCD keypad profiles passed owner-confirmed physical functional tests, 30-minute endurance runs and three cold boots each on Arduino UNO R3. LCD qualification used a 1 kΩ series resistor on D10; consult the wiring guide before connecting a shield. MIT licensed.
+
+[Official 1.0.1 release and firmware](https://github.com/James-HoneyBadger/Nimble_OS/releases/tag/v1.0.1) · [Original hardware demonstration (12-second MP4)](https://github.com/James-HoneyBadger/Nimble_OS/releases/download/v1.0.1/Nimble-OS-TesseraGrid-Nano-Original-Demo.mp4)
+
+- **[TesseraGrid for TempleOS](https://github.com/James-HoneyBadger/TesseraGrid_TempleOS)** and **[Debian GNU/Hurd](https://github.com/James-HoneyBadger/TesseraGrid_Debian_GNU_Hurd)** — personal platform ports of TesseraGrid.
+
+## Personal Apple applications
 
 **[HB PILOT](https://github.com/James-HoneyBadger/HB_PILOT)** brings FREDDIE PILOT to macOS. You can step through a modern PILOT program or browse the 29 photographs of my original listings. This edition is for macOS. The [cross-platform HB PILOT project](https://github.com/HoneyBadgerUniverseLLC/HB_PILOT) lives under the LLC.
 
@@ -20,20 +35,13 @@ In 1981, I wrote a PILOT editor and interpreter for my father’s KIM-1. Forty-f
 
 **[Tessera Bloom](https://github.com/James-HoneyBadger/Tessera_Bloom)** is an independent pocket garden of living cellular patterns for iPhone, iPad and Apple Watch.
 
-## Personal embedded projects
+## Experimental languages
 
-**[Nimble/OS 1.0.1](https://github.com/James-HoneyBadger/Nimble_OS)** runs directly on an Arduino UNO R3 in native C. It includes **TesseraGrid Nano**: Conway’s Game of Life on a MAX7219 matrix — 64 pixels, 2 KiB of system RAM and an eight-byte Life grid. Both the MAX7219 and hardened 1602 LCD keypad profiles passed owner-confirmed physical functional tests, 30-minute endurance runs and three cold boots each on Arduino UNO R3. LCD qualification used a 1 kΩ series resistor on D10; consult the wiring guide before connecting a shield. MIT licensed.
+- **[Gulf of Mexico](https://github.com/James-HoneyBadger/GulfOfMexico)** — an independent experimental language interpreter and IDE inspired by DreamBerd.
 
-[Official 1.0.1 release and firmware](https://github.com/James-HoneyBadger/Nimble_OS/releases/tag/v1.0.1) · [Original hardware demonstration (12-second MP4)](https://github.com/James-HoneyBadger/Nimble_OS/releases/download/v1.0.1/Nimble-OS-TesseraGrid-Nano-Original-Demo.mp4)
+## Upstream contributions
 
-## Also on my desk
-
-- **[HB Wayfarer](https://github.com/James-HoneyBadger/HB_Wayfarer)** — preserving an original HP 620LX palmtop and NetBSD/hpcsh.
-- **[HB Odyssey](https://github.com/James-HoneyBadger/HB_Odyssey)** — HP 620LX emulation and bring-your-own-ROM tooling.
-- **[TesseraGrid for TempleOS](https://github.com/James-HoneyBadger/TesseraGrid_TempleOS)** and **[Debian GNU/Hurd](https://github.com/James-HoneyBadger/TesseraGrid_Debian_GNU_Hurd)** — personal platform ports of TesseraGrid.
-
-- **[Project Brassyn](https://github.com/James-HoneyBadger/Project_Brassyn)** (formerly Operation Honey Bee) — What if 32-bit Windows 2000 Professional had continued to evolve? An independent, original compatibility and modernization experiment, with a source-only SP7 release and a bring-your-own-licensed-Windows-media policy.
-- **Iowa Small Claims Guide** (not currently listed publicly) — An independent educational project covering the process from filing through judgment.
+My contribution forks are separate from original projects: [AppImage directory](https://github.com/James-HoneyBadger/appimage.github.io), [awesome-pico-calc](https://github.com/James-HoneyBadger/awesome-pico-calc) and [awesome-retro-computing](https://github.com/James-HoneyBadger/awesome-retro-computing). Their upstream licenses and attribution apply.
 
 ## Honey Badger Universe LLC
 
