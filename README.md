@@ -18,6 +18,7 @@ In 1981, I wrote a PILOT editor and interpreter for my father’s KIM-1. Forty-f
 ## Experimental platforms
 
 - [Gizmo/OS](https://github.com/James-HoneyBadger/Gizmo_OS) and [Vega/OS](https://github.com/James-HoneyBadger/Vega_OS) — native personal operating environments for the RP6502 and VGA32.
+- [SingZau 1965](https://github.com/James-HoneyBadger/SingZau_1965) — independent graphical operating system for an ESP32 hobby computer.
 
 **[Nimble/OS 1.0.1](https://github.com/James-HoneyBadger/Nimble_OS)** runs directly on an Arduino UNO R3 in native C. It includes **TesseraGrid Nano**: Conway’s Game of Life on a MAX7219 matrix — 64 pixels, 2 KiB of system RAM and an eight-byte Life grid. Both the MAX7219 and hardened 1602 LCD keypad profiles passed owner-confirmed physical functional tests, 30-minute endurance runs and three cold boots each on Arduino UNO R3. LCD qualification used a 1 kΩ series resistor on D10; consult the wiring guide before connecting a shield. MIT licensed.
 
@@ -35,7 +36,7 @@ In 1981, I wrote a PILOT editor and interpreter for my father’s KIM-1. Forty-f
 
 **[Pebble Pal](https://github.com/James-HoneyBadger/Pebble_Pal_iPhone)** is a pet rock for iPhone and Apple Watch. Care for your pebble, explore outings, collect keepsakes, play mini-games and join friends nearby. Yes, it’s a rock. [Available on the App Store](https://apps.apple.com/us/app/pebble-pal/id6847649774).
 
-**[Tessera Bloom](https://github.com/James-HoneyBadger/Tessera_Bloom)** is an independent pocket garden of living cellular patterns for iPhone, iPad and Apple Watch.
+**[Tessera Bloom](https://github.com/James-HoneyBadger/Tessera_Bloom)** is an independent pocket garden of living cellular patterns for iPhone, iPad and Apple Watch. [Available on the App Store](https://apps.apple.com/us/app/tessera-bloom/id6849184269).
 
 ## Experimental languages
 
