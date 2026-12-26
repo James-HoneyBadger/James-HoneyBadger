@@ -17,6 +17,8 @@ In 1981, I wrote a PILOT editor and interpreter for my father’s KIM-1. Forty-f
 
 ## Experimental platforms
 
+- [Gizmo/OS](https://github.com/James-HoneyBadger/Gizmo_OS) and [Vega/OS](https://github.com/James-HoneyBadger/Vega_OS) — native personal operating environments for the RP6502 and VGA32.
+
 **[Nimble/OS 1.0.1](https://github.com/James-HoneyBadger/Nimble_OS)** runs directly on an Arduino UNO R3 in native C. It includes **TesseraGrid Nano**: Conway’s Game of Life on a MAX7219 matrix — 64 pixels, 2 KiB of system RAM and an eight-byte Life grid. Both the MAX7219 and hardened 1602 LCD keypad profiles passed owner-confirmed physical functional tests, 30-minute endurance runs and three cold boots each on Arduino UNO R3. LCD qualification used a 1 kΩ series resistor on D10; consult the wiring guide before connecting a shield. MIT licensed.
 
 [Official 1.0.1 release and firmware](https://github.com/James-HoneyBadger/Nimble_OS/releases/tag/v1.0.1) · [Original hardware demonstration (12-second MP4)](https://github.com/James-HoneyBadger/Nimble_OS/releases/download/v1.0.1/Nimble-OS-TesseraGrid-Nano-Original-Demo.mp4)
@@ -50,7 +52,7 @@ Most of my operating systems and larger software projects live in the organizati
 - [Time Warp Studio](https://github.com/HoneyBadgerUniverseLLC/Time_Warp_Studio) — a local-first IDE for ten classic programming languages, with integrated editing, debugging, graphics and sound.
 - [TesseraGrid](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid) — cellular automata on everything from modern desktops to retro hardware.
 - [Satchel/OS](https://github.com/HoneyBadgerUniverseLLC/Satchel_OS) — a self-contained operating system for Clockwork PicoCalc, with programming languages, a file manager, an editor and the Burrows Micro desktop.
-- [Mellivora/OS](https://github.com/HoneyBadgerUniverseLLC/Mellivora_OS), [Gizmo/OS](https://github.com/HoneyBadgerUniverseLLC/Gizmo_OS) and [Vega/OS](https://github.com/HoneyBadgerUniverseLLC/Vega_OS) — original operating system projects for PCs and small computers.
+- [Mellivora/OS](https://github.com/HoneyBadgerUniverseLLC/Mellivora_OS) — an original operating system for 32-bit PCs.
 - [Farthing Register](https://github.com/HoneyBadgerUniverseLLC/Farthing_Register) (formerly Honey Ledger) — local-first personal finance software with Microsoft Money migration support.
 - [HB SunRise](https://github.com/HoneyBadgerUniverseLLC/HB_SunRise) — recover and export supported historical Microsoft Money data without modifying the original files.
 
