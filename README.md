@@ -69,3 +69,5 @@ Most of my operating systems and larger software projects live in the organizati
 ## Licensing
 
 Selected original written profile and governance text is CC BY 4.0. See [NOTICE.md](NOTICE.md).
+
+[Project lifecycle, platform directory, dependency inventories and contributors](https://github.com/James-HoneyBadger/.github/blob/main/PORTFOLIO.md)
