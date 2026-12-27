@@ -2,15 +2,25 @@
 
 I’m a retired client/server applications developer in Iowa. I spent part of my career writing COBOL on an IBM 3090, then moved on to PeopleSoft and C#. These days I write whatever sounds like fun.
 
-I also own **[Honey Badger Universe LLC](https://github.com/HoneyBadgerUniverseLLC)**, my home for operating systems, retrocomputing, development tools and local-first applications. My guiding principles are simple: local-first, offline-by-default, and deterministic first, AI optional.
+I also own **[Honey Badger Universe LLC](https://github.com/HoneyBadgerUniverseLLC)**, my independent software workshop for operating systems, retrocomputing, development tools and local-first applications.
 
 [Honey Badger Universe website](https://honeybadgeruniverse.com/) · [My origin story](https://honeybadgeruniverse.com/origin/) · [Personal website](https://james-honeybadger.github.io/) · [HBU Discord community](https://discord.gg/Vu2sq8WYbN)
 
 In 1981, I wrote a PILOT editor and interpreter for my father’s KIM-1. Forty-five years later, I got the handwritten machine-code listings running again. Now I can run the same program on my Mac.
 
+## What ties these projects together?
+
+I like keeping old computers, languages and software useful, not just keeping them on a shelf. I also enjoy wondering what computing might look like if some of the paths we abandoned years ago had continued instead. Sometimes that means extending Windows 2000; sometimes it means building an entirely new little operating system.
+
+The same idea applies to modern applications: I want to be able to use my own computer and work with my own data without having to rely on someone else's server.
+
+**Local-first, offline-by-default, and deterministic first, AI optional.**
+
+I try to document what actually works, what I've tested and what is still experimental. When a project is finished, I'm quite happy to leave it alone apart from bug fixes. Not everything needs to grow into a major undertaking.
+
 ## Retrocomputing & preservation
 
-- **[Project Brassyn](https://github.com/James-HoneyBadger/Project_Brassyn)** (formerly Operation Honey Bee) — What if 32-bit Windows 2000 Professional had continued to evolve? An independent, original compatibility and modernization experiment, with a source-only SP7 release and a bring-your-own-licensed-Windows-media policy.
+- **[Project Brassyn](https://github.com/James-HoneyBadger/Project_Brassyn)** (formerly Operation Honey Bee) — What if 32-bit Windows 2000 Professional had continued to evolve? An independent, noncommercial compatibility and modernization experiment, with source-only releases and a bring-your-own-licensed-Windows-media policy.
 - **[FREDDIE PILOT 1981](https://github.com/James-HoneyBadger/Freddie_PILOT_1981)** — my recovered 6502 PILOT editor and interpreter, restored for the original KIM-1 environment.
 - **[HB Wayfarer](https://github.com/James-HoneyBadger/HB_Wayfarer)** — preserving an original HP 620LX palmtop and NetBSD/hpcsh.
 - **[HB Odyssey](https://github.com/James-HoneyBadger/HB_Odyssey)** — HP 620LX emulation and bring-your-own-ROM tooling.
@@ -48,7 +58,7 @@ My contribution forks are separate from original projects: [AppImage directory](
 
 ## Honey Badger Universe LLC
 
-Most of my operating systems and larger software projects live in the organization, including:
+My personal projects and LLC projects share the same general philosophy, but they remain separately maintained and licensed. Some of my larger software projects live in the organization, including:
 
 - [Time Warp Studio](https://github.com/HoneyBadgerUniverseLLC/Time_Warp_Studio) — a local-first IDE for ten classic programming languages, with integrated editing, debugging, graphics and sound.
 - [TesseraGrid](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid) — cellular automata on everything from modern desktops to retro hardware.
