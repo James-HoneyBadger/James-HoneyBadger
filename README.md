@@ -34,7 +34,7 @@ I try to document what actually works, what I've tested and what is still experi
 
 [Official 1.0.1 release and firmware](https://github.com/James-HoneyBadger/Nimble_OS/releases/tag/v1.0.1) · [Original hardware demonstration (12-second MP4)](https://github.com/James-HoneyBadger/Nimble_OS/releases/download/v1.0.1/Nimble-OS-TesseraGrid-Nano-Original-Demo.mp4)
 
-- **[TesseraGrid for TempleOS](https://github.com/James-HoneyBadger/TesseraGrid_TempleOS)** and **[Debian GNU/Hurd](https://github.com/James-HoneyBadger/TesseraGrid_Debian_GNU_Hurd)** — personal platform ports of TesseraGrid.
+- **[TesseraGrid for TempleOS](https://github.com/James-HoneyBadger/TesseraGrid_TempleOS)**, **[Debian GNU/Hurd](https://github.com/James-HoneyBadger/TesseraGrid_Debian_GNU_Hurd)** and **[OS/2 Warp](https://github.com/James-HoneyBadger/TesseraGrid_OS2)** — personal platform ports of TesseraGrid.
 
 ## Personal Apple applications
 
@@ -58,7 +58,7 @@ My contribution forks are separate from original projects: [AppImage directory](
 
 ## Honey Badger Universe LLC
 
-My personal projects and LLC projects share the same general philosophy, but they remain separately maintained and licensed. Some of my larger software projects live in the organization, including:
+The projects above are maintained under my personal GitHub account. The following are separate LLC projects, linked here for reference. The two portfolios share a philosophy, not a single publisher or license. Cross-project reuse follows the applicable upstream license and attribution.
 
 - [Time Warp Studio](https://github.com/HoneyBadgerUniverseLLC/Time_Warp_Studio) — a local-first IDE for ten classic programming languages, with integrated editing, debugging, graphics and sound.
 - [TesseraGrid](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid) — cellular automata on everything from modern desktops to retro hardware.
