@@ -27,6 +27,9 @@ I try to document what actually works, what I've tested and what is still experi
 
 ## Experimental platforms
 
+- [Mellivora/OS](https://github.com/James-HoneyBadger/Mellivora_OS) — an independent original 32-bit x86 hobby operating system.
+- [HB Kestrel](https://github.com/James-HoneyBadger/HB_Kestrel) — fictional 6502 and 65816 computers and their development tools.
+- [TesseraGrid for KIM Uno](https://github.com/James-HoneyBadger/TesseraGrid_KIMUno) — native 6502 cellular automata in 500 bytes.
 - [Gizmo/OS](https://github.com/James-HoneyBadger/Gizmo_OS) and [Vega/OS](https://github.com/James-HoneyBadger/Vega_OS) — native personal operating environments for the RP6502 and VGA32.
 - [SingZau 1965](https://github.com/James-HoneyBadger/SingZau_1965) — independent graphical operating system for an ESP32 hobby computer.
 
@@ -35,18 +38,6 @@ I try to document what actually works, what I've tested and what is still experi
 [Official 1.0.1 release and firmware](https://github.com/James-HoneyBadger/Nimble_OS/releases/tag/v1.0.1) · [Original hardware demonstration (12-second MP4)](https://github.com/James-HoneyBadger/Nimble_OS/releases/download/v1.0.1/Nimble-OS-TesseraGrid-Nano-Original-Demo.mp4)
 
 - **[TesseraGrid for TempleOS](https://github.com/James-HoneyBadger/TesseraGrid_TempleOS)**, **[Debian GNU/Hurd](https://github.com/James-HoneyBadger/TesseraGrid_Debian_GNU_Hurd)** and **[OS/2 Warp](https://github.com/James-HoneyBadger/TesseraGrid_OS2)** — personal platform ports of TesseraGrid.
-
-## Personal Apple applications
-
-**[HB PILOT](https://github.com/James-HoneyBadger/HB_PILOT)** brings FREDDIE PILOT to macOS. You can step through a modern PILOT program or browse the 29 photographs of my original listings. This edition is for macOS. The [cross-platform HB PILOT project](https://github.com/HoneyBadgerUniverseLLC/HB_PILOT) lives under the LLC.
-
-**[TesseraGrid Lab](https://github.com/James-HoneyBadger/Tessera_Grid_Apple)** lets you draw a pattern on an iPhone or iPad and watch it evolve. Start with Conway’s Game of Life, try Langton’s Ant or make up your own rules. It uses the LLC’s [TesseraGrid](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid) engine.
-
-[![Download TesseraGrid Lab on the App Store](https://raw.githubusercontent.com/James-HoneyBadger/Tessera_Grid_Apple/main/docs/assets/app-store.svg)](https://apps.apple.com/us/app/tesseragrid-lab/id6846962721)
-
-**[Pebble Pal](https://github.com/James-HoneyBadger/Pebble_Pal_iPhone)** is a pet rock for iPhone and Apple Watch. Care for your pebble, explore outings, collect keepsakes, play mini-games and join friends nearby. Yes, it’s a rock. [Available on the App Store](https://apps.apple.com/us/app/pebble-pal/id6847649774).
-
-**[Tessera Bloom](https://github.com/James-HoneyBadger/Tessera_Bloom)** is an independent pocket garden of living cellular patterns for iPhone, iPad and Apple Watch. [Available on the App Store](https://apps.apple.com/us/app/tessera-bloom/id6849184269).
 
 ## Experimental languages
 
@@ -63,9 +54,20 @@ The projects above are maintained under my personal GitHub account. The followin
 - [Time Warp Studio](https://github.com/HoneyBadgerUniverseLLC/Time_Warp_Studio) — a local-first IDE for ten classic programming languages, with integrated editing, debugging, graphics and sound.
 - [TesseraGrid](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid) — cellular automata on everything from modern desktops to retro hardware.
 - [Satchel/OS](https://github.com/HoneyBadgerUniverseLLC/Satchel_OS) — a self-contained operating system for Clockwork PicoCalc, with programming languages, a file manager, an editor and the Burrows Micro desktop.
-- [Mellivora/OS](https://github.com/HoneyBadgerUniverseLLC/Mellivora_OS) — an original operating system for 32-bit PCs.
 - [Farthing Register](https://github.com/HoneyBadgerUniverseLLC/Farthing_Register) (formerly Honey Ledger) — local-first personal finance software with Microsoft Money migration support.
 - [HB SunRise](https://github.com/HoneyBadgerUniverseLLC/HB_SunRise) — recover and export supported historical Microsoft Money data without modifying the original files.
+
+### LLC Apple applications
+
+**[HB PILOT for macOS](https://github.com/HoneyBadgerUniverseLLC/HB_PILOT_macOS)** brings FREDDIE PILOT to macOS. You can step through a modern PILOT program or browse the 29 photographs of my original listings. This edition is for macOS. The source repositories below are now hosted by the LLC; existing App Store publisher identity is unchanged pending migration. The [cross-platform HB PILOT project](https://github.com/HoneyBadgerUniverseLLC/HB_PILOT) lives under the LLC.
+
+**[TesseraGrid Lab](https://github.com/HoneyBadgerUniverseLLC/Tessera_Grid_Apple)** lets you draw a pattern on an iPhone or iPad and watch it evolve. Start with Conway’s Game of Life, try Langton’s Ant or make up your own rules. It uses the LLC’s [TesseraGrid](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid) engine.
+
+[![Download TesseraGrid Lab on the App Store](https://raw.githubusercontent.com/HoneyBadgerUniverseLLC/Tessera_Grid_Apple/main/docs/assets/app-store.svg)](https://apps.apple.com/us/app/tesseragrid-lab/id6846962721)
+
+**[Pebble Pal](https://github.com/HoneyBadgerUniverseLLC/Pebble_Pal_iPhone)** is a pet rock for iPhone and Apple Watch. Care for your pebble, explore outings, collect keepsakes, play mini-games and join friends nearby. Yes, it’s a rock. [Available on the App Store](https://apps.apple.com/us/app/pebble-pal/id6847649774).
+
+**[Tessera Bloom](https://github.com/HoneyBadgerUniverseLLC/Tessera_Bloom)** is an independent pocket garden of living cellular patterns for iPhone, iPad and Apple Watch. [Available on the App Store](https://apps.apple.com/us/app/tessera-bloom/id6849184269).
 
 [LLC project directory](https://honeybadgeruniverse.com/) · [Personal project directory](https://james-honeybadger.github.io/) · [Personal repositories](https://github.com/James-HoneyBadger?tab=repositories) · [LLC repositories](https://github.com/orgs/HoneyBadgerUniverseLLC/repositories)
 
